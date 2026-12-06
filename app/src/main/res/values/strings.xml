@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KampusPay</string>
+    <string name="app_tagline">E-wallet simulasi</string>
+
+    <!-- Form -->
+    <string name="label_name">Nama lengkap</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Konfirmasi password</string>
+
+    <!-- Login -->
+    <string name="action_login">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="action_go_register">Daftar</string>
+
+    <!-- Register -->
+    <string name="title_register">Buat Akun</string>
+    <string name="action_register">Daftar</string>
+    <string name="register_have_account">Sudah punya akun?</string>
+    <string name="action_go_login">Masuk</string>
+
+    <!-- Validasi -->
+    <string name="error_name_empty">Nama tidak boleh kosong</string>
+    <string name="error_email_empty">Email tidak boleh kosong</string>
+    <string name="error_email_invalid">Format email tidak valid</string>
+    <string name="error_password_empty">Password tidak boleh kosong</string>
+    <string name="error_password_short">Password minimal 6 karakter</string>
+    <string name="error_password_mismatch">Konfirmasi password tidak sama</string>
+
+    <!-- Pesan error dari server -->
+    <string name="error_login_failed">Email atau password salah</string>
+    <string name="error_email_taken">Email sudah terdaftar</string>
+    <string name="error_weak_password">Password terlalu lemah, gunakan minimal 6 karakter</string>
+    <string name="error_network">Tidak ada koneksi internet. Periksa jaringan lalu coba lagi</string>
+    <string name="error_too_many_requests">Terlalu banyak percobaan. Coba lagi beberapa saat lagi</string>
+    <string name="error_unknown">Terjadi kesalahan. Silakan coba lagi</string>
+
+    <!-- Main -->
+    <string name="main_greeting">Halo, %1$s</string>
+    <string name="main_balance_label">Saldo kamu</string>
+    <string name="main_placeholder">Halaman beranda akan dilengkapi di minggu berikutnya</string>
+    <string name="action_logout">Keluar (Logout)</string>
+    <string name="logout_confirm_title">Keluar dari akun?</string>
+    <string name="logout_confirm_message">Kamu perlu login lagi untuk memakai aplikasi.</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_logout_confirm">Keluar</string>
+
+    <string name="balance_label">Saldo KampusPay</string>
+    <string name="history_title">Riwayat transaksi</string>
+    <string name="empty_transactions">Belum ada transaksi.\nKetuk Transaksi untuk top up atau bayar.</string>
+    <string name="action_add">Transaksi</string>
+
+    <string name="dialog_add_title">Transaksi Baru</string>
+    <string name="dialog_edit_title">Ubah transaksi</string>
+    <string name="action_save">Simpan</string>
+    <string name="type_income">Top Up</string>
+    <string name="type_expense">Bayar</string>
+    <string name="hint_title">Metode / tujuan</string>
+    <string name="hint_amount">Nominal (Rp)</string>
+    <string name="hint_note">Catatan (opsional)</string>
+    <string name="error_title_empty">Pilih metode atau tujuan</string>
+    <string name="error_amount_invalid">Nominal harus lebih dari 0</string>
+
+    <string name="action_transfer">Transfer</string>
+    <string name="action_send">Kirim</string>
+    <string name="dialog_transfer_title">Transfer saldo</string>
+    <string name="hint_email">Email penerima</string>
+
+    <string name="qr_my_button">QR Saya</string>
+    <string name="qr_scan_button">Scan QR</string>
+    <string name="qr_my_title">QR KampusPay saya</string>
+    <string name="qr_pay_title">Bayar via QR</string>
+    <string name="qr_close">Tutup</string>
+    <string name="qr_pay_confirm">Bayar</string>
+    <string name="qr_scan_prompt">Arahkan kamera ke QR KampusPay</string>
+    <string name="qr_invalid">QR ini bukan QR KampusPay</string>
+
+    <string name="type_topup">Top Up</string>
+    <string name="type_pay">Bayar</string>
+    <string name="hint_category_topup">Metode top up</string>
+    <string name="hint_category_pay">Bayar untuk</string>
+    <string name="error_category_empty">Pilih salah satu</string>
+    <string name="dialog_topup_title">Top Up Saldo</string>
+    <string name="dialog_pay_title">Bayar</string>
+</resources>
